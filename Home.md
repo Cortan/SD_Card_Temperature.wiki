@@ -15,7 +15,7 @@
 
 ![](https://potentiallabs.com/cart/image/cache/catalog/Arduino%20Kits/Arduino_Mega_2560_India-200x200.jpg)
 
-### Whera you can buy it
+### Where you can buy it
 
 1. [Micro SD card module](https://potentiallabs.com/cart/buy-micro-sd-card-module-online-hyderabad-india) 
 2. [Arduino MEGA 2560](https:/gme.sk/vyvojovy-kit-arduino-mega-adk)
