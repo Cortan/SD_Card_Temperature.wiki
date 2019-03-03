@@ -1,4 +1,4 @@
-# Hello! This is my first page on WIKI!
+# **Hello!** This is my first page on WIKI!
 ## CD_Card
 ## Measuring temperature
 
@@ -17,8 +17,6 @@
 
 ![](https://potentiallabs.com/cart/image/cache/catalog/Arduino%20Kits/Arduino_Mega_2560_India-200x200.jpg)
 
-* Breadboard
-
-![adsd](https://www.newark.com/productimages/standard/en_US/11X5666-40.jpg)
-
 ### How to make it
+
+1. Connetion
