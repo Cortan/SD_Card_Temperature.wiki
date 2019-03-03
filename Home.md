@@ -26,3 +26,5 @@ You must care to connect ..
 ![](https://howtomechatronics.com/wp-content/uploads/2016/08/Arduino-SD-Card-Module-Circuit-Schematics-Tutorial.png)
 
 If you are going to ...
+
+2. The code
