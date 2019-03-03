@@ -6,12 +6,13 @@
 
 ### Used components:
 * Micro SD Card Module For Arduino
+
 ![](https://my-test-11.slatic.net/p/2/micro-sd-tf-card-reader-module-compatible-for-arduino-rpi-avr-6129-414386881-a438f9d66208e7dd5a988ef813b711df-product.jpg)
-
 * Termistor
-![](https://www.kitronik.co.uk/media/catalog/product/cache/1/small_image/200x/9df78eab33525d08d6e5fb8d27136e95/c/3/c3006-2k2_large_22k_thermistor.jpg)
 
+![](https://www.kitronik.co.uk/media/catalog/product/cache/1/small_image/200x/9df78eab33525d08d6e5fb8d27136e95/c/3/c3006-2k2_large_22k_thermistor.jpg)
 * Arduino MEGA 2560
+
 ![](https://potentiallabs.com/cart/image/cache/catalog/Arduino%20Kits/Arduino_Mega_2560_India-200x200.jpg)
 
 ### Whera you can buy it
