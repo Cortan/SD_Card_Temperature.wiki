@@ -16,9 +16,9 @@
 
 ### Whera you can buy it
 
-1. Micro SD card module 
-2. Arduino MEGA 2560 [Arduino MEGA 2560](https:/gme.sk/vyvojovy-kit-arduino-mega-adk)
-3. Termistor
+1. [Micro SD card module](https://potentiallabs.com/cart/buy-micro-sd-card-module-online-hyderabad-india) 
+2. [Arduino MEGA 2560](https:/gme.sk/vyvojovy-kit-arduino-mega-adk)
+3. [Termistor](https://gme.sk/termistor-ntc-ntc-640-12k)
 
 ### How to make it
 
