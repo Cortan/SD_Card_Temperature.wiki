@@ -51,6 +51,5 @@ You can download on this websites:
 
 You can include library using this code:
 
-`#include <SPI.h>`
-
-`#include <SD.h>`
+`#include <SPI.h>
+ #include <SD.h>`
