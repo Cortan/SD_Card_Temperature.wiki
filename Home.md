@@ -57,7 +57,7 @@ You can include library using this code:
 
 Connection table
 
-| First Header  | Second Header |
+| Pin Out  | Arduino pinns |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| VCC | 5V  |
+| GND  | GND  |
