@@ -48,3 +48,8 @@ You can download on this websites:
 1. 1. B
 1. 2. C
 1. 3. D
+
+You can include library using this code:
+
+`#include <SPI.h>`
+`#include <SD.h>`
