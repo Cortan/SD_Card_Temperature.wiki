@@ -43,13 +43,15 @@ You can download on this websites:
 ### Faetures:
 
 1. Input Voltage: 3.3V/5V
-2. With all SD SPI Pins out : 
-      -MOSI,
-          -SCK, MISO and CS ,for further connection
+2. With all SD SPI Pins out :MOSI,SCK, MISO and CS ,for further connection
 3. Through programming, you can read and write to the SD card using your arduino
 4. Make your SD application more easier and simple
 5. Communicate with Arduino using SPI interface
 6. Only use 4 I/O pins on the Arduino
+
+1. First list item
+    - First nested list item
+     - Second nested list item
 
 ### Diagram above shows the simple connection between Micro SD Card Module and Arduino MEGA 2560:
 
