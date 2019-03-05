@@ -42,7 +42,7 @@ You can download on this websites:
 5. Communicate with Arduino using SPI interface
 6. Only use 4 I/O pins on the Arduino
 
-Diagram above shows the simple connection between Micro SD Card Module and Arduino MEGA 2560:
+### Diagram above shows the simple connection between Micro SD Card Module and Arduino MEGA 2560:
 
 * Connect VCC with 3,3V in the Arduino.
 * Then, connect the GND of SD card to the ground of Arduino.
@@ -51,15 +51,19 @@ Diagram above shows the simple connection between Micro SD Card Module and Ardui
 * MOSI connect to the pin 51
 * Lastly, connect MISO to pin 50
 
+### Connection table
+
+| Pin Out  | Arduino pinns |
+| ------------- | ------------- |
+| VCC | 3,3V  |
+| GND  | GND  |
+| CS  | 53  |
+| SCK  | 52  |
+| MOSI  | 51  |
+| MISO  | 50  |
+
 You can include library using this code:
 
 `#include <SPI.h>`
 
  `#include <SD.h>`
-
-Connection table
-
-| Pin Out  | Arduino pinns |
-| ------------- | ------------- |
-| VCC | 5V  |
-| GND  | GND  |
