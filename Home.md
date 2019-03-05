@@ -25,7 +25,7 @@
 
 ### SC card module
 
-The micro SD card breakout board is a peripheral that is compatible with the Arduino MEGA 2560. However, we need to use the library for that specified, namely <SPI.h> and <SD.h>. The adapter itself has CS (chip select), SCK (serial clock), MOSI (master-out, slave-in), MISO (master-in, slave-out) to power.
+The **micro SD card** breakout board is a peripheral that is compatible with the Arduino MEGA 2560. However, we need to use the library for that specified, namely _<SPI.h>_ and _<SD.h>_. The adapter itself has **CS** (chip select), **SCK** (serial clock), **MOSI** (master-out, slave-in),**MISO** (master-in, slave-out) to power.
 
 You can download on this websites:
 
