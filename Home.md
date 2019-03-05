@@ -21,7 +21,14 @@
 2. [Arduino MEGA 2560](https:/gme.sk/vyvojovy-kit-arduino-mega-adk)
 3. [Termistor](https://gme.sk/termistor-ntc-ntc-640-12k)
 
-### How to make it
+> Blockquotes are very handy in email to emulate reply text.
+> This line is part of the same quote.
+
+Quote break.
+
+> This is a very long line that will still be quoted properly when it wraps.
+
+## How to make it
 
 ### SC card module
 
