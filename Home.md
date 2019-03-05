@@ -67,3 +67,7 @@ You can include library using this code:
 `#include <SPI.h>`
 
  `#include <SD.h>`
+
+You can download PDF:
+
+[SD_Card.pdf](https://github.com/Cortan/SD_Card_Temperature/blob/master/SD%20katra.pdf)
