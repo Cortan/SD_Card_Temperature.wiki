@@ -23,15 +23,9 @@
 
 ### How to make it
 
-1. Connetion
+### SC card module
 
-You must care to connect .. 
-
-If you are going to ...
-
-2. The code
-
-For the first you must include libraries.
+The micro SD card breakout board is a peripheral that is compatible with the Arduino MEGA 2560. However, we need to use the library for that specified, namely <SPI.h> and <SD.h>. The adapter itself has CS (chip select), SCK (serial clock), MOSI (master-out, slave-in), MISO (master-in, slave-out) to power.
 
 You can download on this websites:
 
@@ -39,15 +33,23 @@ You can download on this websites:
 
 [<SD.h>](https://github.com/arduino-libraries/SD)
 
-* fasfsaf
+### Faetures:
 
-* afassaf9
-* * adasdsada
-* * *  asdsada
-1. A
-1. 1. B
-1. 2. C
-1. 3. D
+1. Input Voltage: 3.3V/5V
+2. With all SD SPI Pins out :MOSI, SCK, MISO and CS ,for further connection
+3. Through programming, you can read and write to the SD card using your arduino
+4. Make your SD application more easier and simple
+5. Communicate with Arduino using SPI interface
+6. Only use 4 I/O pins on the Arduino
+
+Diagram above shows the simple connection between Micro SD Card Module and Arduino MEGA 2560:
+
+* Connect VCC with 3,3V in the Arduino.
+* Then, connect the GND of SD card to the ground of Arduino.
+* Connect CS to pin 53
+* Connect SCK to pin 52
+* MOSI connect to the pin 51
+* Lastly, connect MISO to pin 50
 
 You can include library using this code:
 
