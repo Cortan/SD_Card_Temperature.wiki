@@ -76,4 +76,4 @@ You can include library using this code:
 
 You can download PDF:
 
-[SD_Card.pdf](https://github.com/Cortan/SD_Card_Temperature/wiki/pdf/SD_karta.pdf)
+[SD_Card.pdf](C:\Users\Lenovo\Documents\GitHub\SD_Card_Temperature.wiki\SD_katra.pdf)
