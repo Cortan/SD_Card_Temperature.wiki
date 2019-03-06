@@ -78,6 +78,25 @@ You can include library using this code:
 
  `#include <SD.h>`
 
+### How to initialiye SD card
+
+`Serial.begin(9600);`
+  `while (!Serial) {`
+    `;                 `
+  `//wait for serial port to connect`
+  `}`
+
+  `T0 = 30 + 273.15;`
+  `Serial.print("Initialization SD card...");`
+
+  `if (!SD.begin(chipSelect)) {`
+    `Serial.println("Loading failed!");`
+      `// don't do anything more:`
+    `return;`
+  `}`
+  `Serial.println("Card loaded.");`
+`}`
+
 You can download PDF:
 
 [SD_Card.pdf](https://github.com/Cortan/SD_Card_Temperature/raw/master/SD%20katra.pdf)
