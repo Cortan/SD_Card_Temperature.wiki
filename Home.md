@@ -78,7 +78,7 @@ You can include library using this code:
 
  `#include <SD.h>`
 
-### How to initialiye SD card
+### How to initialize SD card
 
 ```
 Serial.begin(9600);
@@ -87,7 +87,6 @@ Serial.begin(9600);
   //wait for serial port to connect
   }
 
-  T0 = 30 + 273.15;
   Serial.print("Initialization SD card...");
 
   if (!SD.begin(chipSelect)) {
